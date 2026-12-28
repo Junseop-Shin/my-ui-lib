@@ -10,7 +10,7 @@ const Checkbox = React.forwardRef<
   <CheckboxPrimitive.Root
     ref={ref}
     className={cn(
-      "peer h-[18px] w-[18px] shrink-0 rounded-[5px] border border-border bg-background transition-colors",
+      "peer h-checkbox w-checkbox shrink-0 rounded-[5px] border border-border bg-background transition-colors",
       "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
       // Base UI Checkbox는 <span>을 렌더하므로 :disabled가 걸리지 않고,
       // 상태를 값이 아닌 속성 존재(data-checked)로 노출한다.

@@ -52,7 +52,7 @@ import { ThemeProvider, useTheme, DESIGN_THEMES } from "@junseop-shin/my-ui-lib"
 
 ```tsx
 const { theme, setTheme, mode, setMode, resolvedMode } = useTheme();
-// theme: default | finance | vintage-paper | mocha-mousse | neo-brutalism | claymorphism
+// theme: default | finance | vintage-paper | mocha-mousse | neo-brutalism | claymorphism | seed
 // mode: light | dark | system   resolvedMode: light | dark
 ```
 

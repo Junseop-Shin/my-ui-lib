@@ -16,6 +16,8 @@
 ### Added
 
 - 디자인 테마 6종: `default` `finance` `vintage-paper` `mocha-mousse` `neo-brutalism` `claymorphism`
+- 디자인 테마 `seed`: 당근 SEED Design의 버튼·입력창·체크박스·뱃지·다이얼로그 치수를 옮겼다. 색은 `default`와 같다.
+- L2 토큰 추가: `--button-radius-lg` `--button-text-sm|md|lg` `--button-weight` `--checkbox-size` `--dialog-title-size`. `Select` · `Textarea` · `Combobox` · `Autocomplete` · `NumberField`는 Input 토큰을, `AlertDialog`는 Dialog 토큰을 따른다. 기존 테마의 렌더링은 그대로다.
 - L1 토큰에 공간(`--space`) · 그림자 6값 · 모션(`--duration-fast` `--duration-normal` `--ease`) · 타이포(`--font-family-serif` `--font-family-mono` `--tracking-normal`) 축 추가
 - L2 컴포넌트 토큰(Button · Input · Card · Badge · Dialog)과 그에 대응하는 Tailwind 유틸리티
 - Button · Input · Card · Badge · Dialog에 `data-ui` · `data-variant` · `data-size` 속성

@@ -25,12 +25,25 @@ describe("parseThemeBlocks", () => {
 
 // 테마 블록이 덮어써도 되는 L2 컴포넌트 토큰. 목록에 없는 이름이 나오면 실패한다 —
 // L1 40개는 여전히 모든 L1 블록에 빠짐없이 있어야 한다.
-const L2_OVERRIDES = new Set([
+const DEFAULT_L2_OVERRIDES = [
   "--button-radius",
   "--badge-radius",
   "--card-shadow",
   "--card-shadow-hover",
   "--dialog-shadow",
+];
+// seed는 색이 아니라 치수가 정체성이라 크기 토큰까지 덮어쓴다.
+const L2_OVERRIDES = new Set([
+  ...DEFAULT_L2_OVERRIDES,
+  "--button-radius-lg",
+  "--button-h-sm", "--button-h-md", "--button-h-lg",
+  "--button-px-sm", "--button-px-md", "--button-px-lg",
+  "--button-text-sm", "--button-text-md", "--button-text-lg",
+  "--button-weight",
+  "--input-radius", "--input-px",
+  "--checkbox-size",
+  "--card-radius",
+  "--dialog-radius", "--dialog-title-size",
 ]);
 
 // default.css만 블록이 넷이다. L1은 조건 없는 :root 바닥값으로 두고(모르는 data-theme 값도
@@ -49,7 +62,7 @@ describe("theme token parity", () => {
   it("ships one file per design theme", () => {
     expect(files).toEqual([
       "claymorphism.css", "default.css", "finance.css",
-      "mocha-mousse.css", "neo-brutalism.css", "vintage-paper.css",
+      "mocha-mousse.css", "neo-brutalism.css", "seed.css", "vintage-paper.css",
     ]);
   });
 
@@ -71,7 +84,7 @@ describe("theme token parity", () => {
     for (const selector of L2_ONLY_BLOCKS) {
       expect({ selector, tokens: [...blocks.get(selector)!].sort() }).toEqual({
         selector,
-        tokens: [...L2_OVERRIDES].sort(),
+        tokens: [...DEFAULT_L2_OVERRIDES].sort(),
       });
     }
   });

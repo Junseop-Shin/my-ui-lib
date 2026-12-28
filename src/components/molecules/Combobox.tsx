@@ -15,7 +15,7 @@ const ComboboxInputGroup = React.forwardRef<
   <ComboboxPrimitive.InputGroup
     ref={ref}
     className={cn(
-      "flex h-10 w-full items-center gap-1 rounded-xl border border-input bg-background px-3",
+      "flex h-input w-full items-center gap-1 rounded-input border-(length:--input-border-w) border-input bg-background px-input-x",
       "focus-within:ring-2 focus-within:ring-ring focus-within:border-transparent",
       "data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50",
       className

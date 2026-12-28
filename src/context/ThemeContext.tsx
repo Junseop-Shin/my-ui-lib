@@ -7,6 +7,7 @@ export const DESIGN_THEMES = [
   "mocha-mousse",
   "neo-brutalism",
   "claymorphism",
+  "seed",
 ] as const
 
 export type DesignTheme = (typeof DESIGN_THEMES)[number]

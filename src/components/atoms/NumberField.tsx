@@ -24,7 +24,7 @@ const NumberFieldGroup = React.forwardRef<
   <NumberFieldPrimitive.Group
     ref={ref}
     className={cn(
-      "inline-flex items-center overflow-hidden rounded-xl border border-input bg-background",
+      "inline-flex items-center overflow-hidden rounded-input border-(length:--input-border-w) border-input bg-background",
       "focus-within:ring-2 focus-within:ring-ring focus-within:border-transparent",
       className
     )}
@@ -34,7 +34,7 @@ const NumberFieldGroup = React.forwardRef<
 NumberFieldGroup.displayName = "NumberField.Group"
 
 const stepperBase = cn(
-  "flex h-10 w-10 shrink-0 items-center justify-center text-muted-foreground transition-colors",
+  "flex h-input w-input shrink-0 items-center justify-center text-muted-foreground transition-colors",
   "hover:bg-accent hover:text-foreground",
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset",
   "data-[disabled]:pointer-events-none data-[disabled]:opacity-50"
@@ -78,7 +78,7 @@ const NumberFieldInput = React.forwardRef<
   <NumberFieldPrimitive.Input
     ref={ref}
     className={cn(
-      "h-10 w-24 bg-transparent px-3 text-center text-sm tabular-nums text-foreground",
+      "h-input w-24 bg-transparent px-input-x text-center text-sm tabular-nums text-foreground",
       "focus:outline-none",
       className
     )}

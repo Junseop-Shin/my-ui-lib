@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { chromium } from "playwright";
 import { resolveStorybookCss } from "./resolve-storybook-css";
 
-const THEMES = ["default", "finance", "vintage-paper", "mocha-mousse", "neo-brutalism", "claymorphism"];
+const THEMES = ["default", "finance", "vintage-paper", "mocha-mousse", "neo-brutalism", "claymorphism", "seed"];
 const MODES = ["light", "dark"];
 
 function luminance([r, g, b]: number[]): number {

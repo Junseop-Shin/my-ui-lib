@@ -8,6 +8,7 @@
 @import "./themes/mocha-mousse.css";
 @import "./themes/neo-brutalism.css";
 @import "./themes/claymorphism.css";
+@import "./themes/seed.css";
 
 /* ─── dark: 변형을 모드 축에 붙인다 ─── */
 /* Tailwind 기본 dark:는 @media (prefers-color-scheme: dark)라 OS 설정만 보고 켜진다.
@@ -31,17 +32,24 @@
    테마의 L2 오버라이드가 먹지 않는다. */
 :where(:root) {
   --button-radius: var(--radius);
+  --button-radius-lg: var(--button-radius);
   --button-h-sm: 2rem;
   --button-h-md: 2.5rem;
   --button-h-lg: 3rem;
   --button-px-sm: 1rem;
   --button-px-md: 1.25rem;
   --button-px-lg: 1.75rem;
+  --button-text-sm: 0.75rem;
+  --button-text-md: 0.875rem;
+  --button-text-lg: 1rem;
+  --button-weight: 500;
 
   --input-h: 2.5rem;
   --input-radius: calc(var(--radius) + 8px);
   --input-border-w: 1px;
   --input-px: 0.75rem;
+
+  --checkbox-size: 1.125rem;
 
   --card-radius: calc(var(--radius) + 16px);
   --card-padding: 1.5rem;
@@ -54,6 +62,7 @@
 
   --dialog-radius: calc(var(--radius) + 16px);
   --dialog-padding: 1.5rem;
+  --dialog-title-size: 1.125rem;
   --dialog-shadow: var(--shadow-lg);
 }
 
@@ -106,6 +115,7 @@
 
   /* L2 — 컴포넌트 토큰을 유틸리티로 */
   --radius-button: var(--button-radius);
+  --radius-button-lg: var(--button-radius-lg);
   --spacing-button-sm: var(--button-h-sm);
   --spacing-button-md: var(--button-h-md);
   --spacing-button-lg: var(--button-h-lg);
@@ -116,6 +126,8 @@
   --radius-input: var(--input-radius);
   --spacing-input: var(--input-h);
   --spacing-input-x: var(--input-px);
+
+  --spacing-checkbox: var(--checkbox-size);
 
   --radius-card: var(--card-radius);
   --spacing-card: var(--card-padding);

@@ -1,0 +1,174 @@
+/* seed — 당근 SEED Design의 치수를 옮긴 테마. 출처: https://github.com/daangn/seed-design (Apache-2.0),
+   packages/rootage. 크기·여백·모서리·그림자·모션만 가져왔고 색과 폰트는 default와 같다.
+   --card-radius는 SEED에 카드 컴포넌트가 없어 우리가 정했다. */
+[data-theme="seed"] {
+  --background: oklch(100% 0 0);
+  --foreground: oklch(13% 0.004 285);
+
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(13% 0.004 285);
+
+  --popover: oklch(100% 0 0);
+  --popover-foreground: oklch(13% 0.004 285);
+
+  --primary: oklch(51% 0.195 256);
+  --primary-foreground: oklch(100% 0 0);
+
+  --secondary: oklch(97% 0.002 285);
+  --secondary-foreground: oklch(13% 0.004 285);
+
+  --muted: oklch(97% 0.002 285);
+  --muted-foreground: oklch(45% 0.005 285);
+
+  --accent: oklch(94% 0.003 285);
+  --accent-foreground: oklch(13% 0.004 285);
+
+  --destructive: oklch(54% 0.22 25);
+  --destructive-foreground: oklch(100% 0 0);
+
+  --success: oklch(60% 0.17 142);
+  --success-foreground: oklch(100% 0 0);
+
+  --warning: oklch(80% 0.16 80);
+  --warning-foreground: oklch(13% 0.004 285);
+
+  --info: oklch(60% 0.15 240);
+  --info-foreground: oklch(100% 0 0);
+
+  --border: oklch(90% 0.003 285);
+  --input: oklch(90% 0.003 285);
+  --ring: oklch(51% 0.195 256);
+
+  --radius: 0.5rem;
+
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+  --font-family-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --tracking-normal: 0em;
+
+  --space: 0.25rem;
+
+  --shadow-color: 0 0 0;
+  --shadow-opacity: 0.08;
+  --shadow-blur: 4px;
+  --shadow-spread: 0px;
+  --shadow-offset-x: 0px;
+  --shadow-offset-y: 1px;
+
+  --duration-fast: 100ms;
+  --duration-normal: 150ms;
+  --ease: cubic-bezier(0.35, 0, 0.35, 1);
+
+  --button-radius: 0.5rem;
+  --button-radius-lg: 0.75rem;
+  --button-h-sm: 2.25rem;
+  --button-h-md: 2.5rem;
+  --button-h-lg: 3.25rem;
+  --button-px-sm: 0.875rem;
+  --button-px-md: 1rem;
+  --button-px-lg: 1.25rem;
+  --button-text-sm: 0.875rem;
+  --button-text-md: 0.875rem;
+  --button-text-lg: 1.125rem;
+  --button-weight: 700;
+
+  --input-radius: 0.5rem;
+  --input-px: 0.875rem;
+
+  --checkbox-size: 1.25rem;
+
+  --card-radius: 1rem;
+  --badge-radius: 0.375rem;
+
+  --dialog-radius: 1.25rem;
+  --dialog-title-size: 1.375rem;
+
+  color-scheme: light;
+}
+
+[data-theme="seed"][data-mode="dark"] {
+  --background: oklch(0% 0 0);
+  --foreground: oklch(96% 0.002 285);
+
+  --card: oklch(11% 0.003 285);
+  --card-foreground: oklch(96% 0.002 285);
+
+  --popover: oklch(11% 0.003 285);
+  --popover-foreground: oklch(96% 0.002 285);
+
+  --primary: oklch(68% 0.18 256);
+  /* 밝은 파랑 위의 흰 글씨는 2.93:1이라 버튼 라벨이 읽히지 않는다. 어두운 전경으로 뒤집는다 */
+  --primary-foreground: oklch(18% 0.02 256);
+
+  --secondary: oklch(15% 0.003 285);
+  --secondary-foreground: oklch(96% 0.002 285);
+
+  --muted: oklch(15% 0.003 285);
+  --muted-foreground: oklch(62% 0.005 285);
+
+  --accent: oklch(18% 0.003 285);
+  --accent-foreground: oklch(96% 0.002 285);
+
+  /* 60%에서는 흰 글씨가 4.41:1로 AA 미달이라 58%로 낮춘다 */
+  --destructive: oklch(58% 0.22 25);
+  --destructive-foreground: oklch(100% 0 0);
+
+  --success: oklch(65% 0.17 142);
+  --success-foreground: oklch(16% 0.02 142);
+
+  --warning: oklch(82% 0.16 80);
+  --warning-foreground: oklch(13% 0.004 285);
+
+  --info: oklch(68% 0.15 240);
+  --info-foreground: oklch(16% 0.02 240);
+
+  --border: oklch(22% 0.004 285);
+  --input: oklch(22% 0.004 285);
+  --ring: oklch(68% 0.18 256);
+
+  --radius: 0.5rem;
+
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+  --font-family-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --tracking-normal: 0em;
+
+  --space: 0.25rem;
+
+  --shadow-color: 0 0 0;
+  --shadow-opacity: 0.5;
+  --shadow-blur: 4px;
+  --shadow-spread: 0px;
+  --shadow-offset-x: 0px;
+  --shadow-offset-y: 1px;
+
+  --duration-fast: 100ms;
+  --duration-normal: 150ms;
+  --ease: cubic-bezier(0.35, 0, 0.35, 1);
+
+  --button-radius: 0.5rem;
+  --button-radius-lg: 0.75rem;
+  --button-h-sm: 2.25rem;
+  --button-h-md: 2.5rem;
+  --button-h-lg: 3.25rem;
+  --button-px-sm: 0.875rem;
+  --button-px-md: 1rem;
+  --button-px-lg: 1.25rem;
+  --button-text-sm: 0.875rem;
+  --button-text-md: 0.875rem;
+  --button-text-lg: 1.125rem;
+  --button-weight: 700;
+
+  --input-radius: 0.5rem;
+  --input-px: 0.875rem;
+
+  --checkbox-size: 1.25rem;
+
+  --card-radius: 1rem;
+  --badge-radius: 0.375rem;
+
+  --dialog-radius: 1.25rem;
+  --dialog-title-size: 1.375rem;
+
+  color-scheme: dark;
+}

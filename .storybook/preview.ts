@@ -18,7 +18,7 @@ const preview: Preview = {
       toolbar: {
         title: "Theme",
         icon: "paintbrush",
-        items: ["default", "finance", "vintage-paper", "mocha-mousse", "neo-brutalism", "claymorphism"],
+        items: ["default", "finance", "vintage-paper", "mocha-mousse", "neo-brutalism", "claymorphism", "seed"],
         dynamicTitle: true,
       },
     },

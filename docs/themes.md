@@ -12,10 +12,13 @@ my-ui-lib은 컬러 모드(`data-mode`)와 디자인 테마(`data-theme`)를 따
 | `mocha-mousse` | 따뜻한 | tweakcn |
 | `neo-brutalism` | 각지고 강한 | tweakcn |
 | `claymorphism` | 둥글고 부드러운 | tweakcn |
+| `seed` | 당근 SEED의 치수. 색은 `default`와 같다 | SEED Design |
 
 ## 출처와 라이선스
 
 레퍼런스 4종의 색·반경·그림자·타이포 값은 [tweakcn](https://github.com/jnsahaj/tweakcn)(Apache-2.0)의 동명 프리셋에서 가져왔다. 이름을 그대로 둔 것은 출처를 밝히기 위해서다. 모션 값(`--duration-*` `--ease`)과 상태색(`--success` `--warning` `--info`)은 tweakcn에 없어 우리가 정했다.
+
+`seed`의 버튼·입력창·체크박스·뱃지·다이얼로그 치수와 그림자·모션 값은 [SEED Design](https://github.com/daangn/seed-design)(Apache-2.0)의 `packages/rootage`에서 가져왔다. 색은 가져오지 않았다. SEED에는 카드 컴포넌트가 없어 `--card-radius`는 우리가 정했다.
 
 ## 폰트
 
@@ -39,6 +42,8 @@ my-ui-lib은 컬러 모드(`data-mode`)와 디자인 테마(`data-theme`)를 따
 | neo-brutalism | dark | 21.00 | 13.08 |
 | claymorphism | light | 11.65 | 3.85 |
 | claymorphism | dark | 13.90 | 6.75 |
+| seed | light | 20.13 | 7.43 |
+| seed | dark | 18.62 | 5.78 |
 
 4.5:1을 못 넘는 조합은 그대로 기록한다. 레퍼런스 테마의 값을 고치지 않는 것이 원칙이고, 이 표는 6단계 판정에서 기준선으로 쓴다.
 
